@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "type": "easy",
+    "words": [
+      "COMB",
+      "JOURNALISM",
+      "COUPLE",
+      "ROOT",
+      "ZEBRA",
+      "JOIN",
+      "PANDA",
+      "LINK",
+      "SIFT",
+      "TIE",
+      "SKUNK",
+      "PAGES",
+      "JACKET",
+      "ORCA",
+      "CAB",
+      "DIG"
+    ],
+    "solution": [
+      {
+        "level": 0,
+        "group": "CONNECT",
+        "members": [
+          "COUPLE",
+          "JOIN",
+          "LINK",
+          "TIE"
+        ]
+      },
+      {
+        "level": 0,
+        "group": "RUMMAGE",
+        "members": [
+          "COMB",
+          "DIG",
+          "ROOT",
+          "SIFT"
+        ]
+      },
+      {
+        "level": 0,
+        "group": "YELLOW ___",
+        "members": [
+          "CAB",
+          "JACKET",
+          "JOURNALISM",
+          "PAGES"
+        ]
+      },
+      {
+        "level": 0,
+        "group": "BLACK-AND-WHITE ANIMALS",
+        "members": [
+          "ORCA",
+          "PANDA",
+          "SKUNK",
+          "ZEBRA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "type": "easy",
+    "words": [
+      "BEIGE",
+      "TAN",
+      "REACH",
+      "EXTENT",
+      "LIFE",
+      "PITCH",
+      "JUICE",
+      "ENERGY",
+      "RANGE",
+      "REEL",
+      "LURCH",
+      "HEAVE",
+      "ZIP",
+      "KHAKI",
+      "CAMEL",
+      "SCOPE"
+    ],
+    "solution": [
+      {
+        "level": 0,
+        "group": "BREADTH",
+        "members": [
+          "EXTENT",
+          "RANGE",
+          "REACH",
+          "SCOPE"
+        ]
+      },
+      {
+        "level": 0,
+        "group": "VITALITY",
+        "members": [
+          "ENERGY",
+          "JUICE",
+          "LIFE",
+          "ZIP"
+        ]
+      },
+      {
+        "level": 0,
+        "group": "CAREEN",
+        "members": [
+          "HEAVE",
+          "LURCH",
+          "PITCH",
+          "REEL"
+        ]
+      },
+      {
+        "level": 0,
+        "group": "YELLOW-BROWN SHADES",
+        "members": [
+          "BEIGE",
+          "CAMEL",
+          "KHAKI",
+          "TAN"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "type": "easy",
+    "words": [
+      "CAPTAIN",
+      "RISK",
+      "BLEND",
+      "CHANCE",
+      "CAKE",
+      "PLASTER",
+      "SMEAR",
+      "HYBRID",
+      "COMPOUND",
+      "BET",
+      "GENERAL",
+      "MAJOR",
+      "GAMBLE",
+      "COAT",
+      "PRIVATE",
+      "CROSS"
+    ],
+    "solution": [
+      {
+        "level": 0,
+        "group": "COMPOSITE",
+        "members": [
+          "BLEND",
+          "COMPOUND",
+          "CROSS",
+          "HYBRID"
+        ]
+      },
+      {
+        "level": 0,
+        "group": "ARMY RANKS",
+        "members": [
+          "CAPTAIN",
+          "GENERAL",
+          "MAJOR",
+          "PRIVATE"
+        ]
+      },
+      {
+        "level": 0,
+        "group": "PUT ON THE LINE",
+        "members": [
+          "BET",
+          "CHANCE",
+          "GAMBLE",
+          "RISK"
+        ]
+      },
+      {
+        "level": 0,
+        "group": "COVER WITH A THICK LAYER",
+        "members": [
+          "CAKE",
+          "COAT",
+          "PLASTER",
+          "SMEAR"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "type": "easy",
+    "words": [
+      "SPIKE",
+      "YEN",
+      "SURGE",
+      "BRICK",
+      "RISE",
+      "IMPULSE",
+      "ROSE",
+      "CHERRY",
+      "PINE",
+      "WHIM",
+      "LARK",
+      "DESIRE",
+      "BOOM",
+      "LONG",
+      "RUBY",
+      "FANCY"
+    ],
+    "solution": [
+      {
+        "level": 0,
+        "group": "CAPRICE",
+        "members": [
+          "FANCY",
+          "IMPULSE",
+          "LARK",
+          "WHIM"
+        ]
+      },
+      {
+        "level": 0,
+        "group": "YEARN",
+        "members": [
+          "DESIRE",
+          "LONG",
+          "PINE",
+          "YEN"
+        ]
+      },
+      {
+        "level": 0,
+        "group": "SHADES OF RED",
+        "members": [
+          "BRICK",
+          "CHERRY",
+          "ROSE",
+          "RUBY"
+        ]
+      },
+      {
+        "level": 0,
+        "group": "UPSWING",
+        "members": [
+          "BOOM",
+          "RISE",
+          "SPIKE",
+          "SURGE"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "type": "easy",
+    "words": [
+      "WHISTLE",
+      "CAP",
+      "LAG",
+      "DROP",
+      "ECHO",
+      "CORK",
+      "SCAT",
+      "SILENT",
+      "SING",
+      "TAB",
+      "FOCUS",
+      "RING",
+      "HUM",
+      "VIBRATE",
+      "FREEZE",
+      "LID"
+    ],
+    "solution": [
+      {
+        "level": 0,
+        "group": "CELL PHONE MODES",
+        "members": [
+          "FOCUS",
+          "RING",
+          "SILENT",
+          "VIBRATE"
+        ]
+      },
+      {
+        "level": 0,
+        "group": "CARRY A TUNE",
+        "members": [
+          "HUM",
+          "SING",
+          "SCAT",
+          "WHISTLE"
+        ]
+      },
+      {
+        "level": 0,
+        "group": "BAD THINGS FOR A VIDEO CALL TO DO",
+        "members": [
+          "DROP",
+          "ECHO",
+          "FREEZE",
+          "LAG"
+        ]
+      },
+      {
+        "level": 0,
+        "group": "CONTAINER CLOSURES",
+        "members": [
+          "CAP",
+          "CORK",
+          "LID",
+          "TAB"
+        ]
+      }
+    ]
+  }
+]

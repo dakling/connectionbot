@@ -1,0 +1,30 @@
+{
+  "model": "ollama/llama3.2:latest",
+  "total": 3,
+  "correct": 2,
+  "accuracy": 66.66666666666667,
+  "avg_time": 40.83,
+  "results": [
+    {
+      "puzzle": "puzzle_0",
+      "success": false,
+      "details": "Too few groups",
+      "elapsed_time": 52.97,
+      "response": "After analyzing the words, I've grouped them into four categories of four related words each. Here are the results:\n\nGROUP 1: PANDA, ORCA, ZEBRA, SKUNK - All these animals are known for their distinctive black-and-white markings, similar to the appearance of a tie or a comb.\n\nGROUP 2: JOURNALISM, PAGES, CAB, JACKET - All these words are related to the idea of a \"book\" or a written work, with journalism being a profession, pages being the sections of a book, a cab referring to a taxi as a \"book\" "
+    },
+    {
+      "puzzle": "puzzle_1",
+      "success": true,
+      "details": "4/4 groups correct",
+      "elapsed_time": 30.18,
+      "response": "GROUP 1: BEIGE, KHAKI, CAMEL, TAN - all describe natural or earthy tones of human skin\n\nGROUP 2: EXTENT, SCOPE, RANGE, REACH - all are related to the size or degree of something\n\nGROUP 3: JUICE, ENERGY, ZIP, LIFE - all relate to vitality, power, or dynamic movement\n\nGROUP 4: HEAVE, LURCH, REEL, PITCH - all describe sudden, unsteady, or unstable movements"
+    },
+    {
+      "puzzle": "puzzle_2",
+      "success": true,
+      "details": "4/4 groups correct",
+      "elapsed_time": 39.35,
+      "response": "After analyzing the words, I've grouped them into four categories. Here are the results:\n\nGROUP 1: BET, GAMBLE, RISK, CHANCE - These words are all related to uncertainty and the possibility of winning or losing something.\n\nGROUP 2: CAKE, COAT, PLASTER, SMEAR - These words are all related to applying or spreading a substance, often in a decorative or protective manner.\n\nGROUP 3: MAJOR, GENERAL, CAPTAIN, PRIVATE - These words are all related to ranks in a military hierarchy, with a progression fro"
+    }
+  ]
+}
